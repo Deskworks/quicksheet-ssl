@@ -1,0 +1,12 @@
+{
+  "name": "quicksheet-ssl",
+  "version": "1.0.0",
+  "description": "SSL certificate expiry checker for any domain",
+  "prefix": "ssl:",
+  "entry": "dotnet run --project QuickSheetSsl.csproj",
+  "params": ["host"],
+  "width": 1,
+  "height": 7,
+  "author": "Deskworks",
+  "repository": "https://github.com/Deskworks/quicksheet-ssl"
+}
